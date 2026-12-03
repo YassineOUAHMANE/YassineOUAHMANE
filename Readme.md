@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://github.com/YassineOUAHMANE/YassineOUAHMANE/blob/main/1691173384667.jpg" width="70%" />
+  <img src="https://github.com/YassineOUAHMANE/YassineOUAHMANE/blob/main/pixlr-image-generator-8577f5a3-3642-408a-8ceb-10d9118bba39.png
+" width="70%" />
 </p>
 
 <blockquote align="center">
