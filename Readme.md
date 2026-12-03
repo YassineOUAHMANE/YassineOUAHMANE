@@ -64,21 +64,29 @@
 
 ---
 
-## 🌟 Top `4` Repositories
+## 🌟 Top `6` Repositories
 
-### 1. `DistribuFlow-Real-Time` 🛡️
+### 1. `gbfs-lakehouse` 🚲
+- **Repo:** [gbfs-lakehouse](https://github.com/YassineOUAHMANE/gbfs-lakehouse)
+> A **batch lakehouse** built on live bike-share feeds from Paris (Vélib') and Nantes (Naolib). Orchestrated with **Dagster**, it lands data as partitioned **Parquet** and models it with **dbt** on **DuckDB** into a star schema, with idempotent ingestion, row-level data contracts, **SCD2** snapshots and asset checks, to show which stations run out of bikes or docks, and when.
+
+### 2. `contract-registry` 📜
+- **Repo:** [contract-registry](https://github.com/YassineOUAHMANE/contract-registry)
+> A production-style **data-contract registry**: a **FastAPI** + **PostgreSQL** service where producers register versioned schemas, and any change that would break a consumer is refused before it ships. Built with **SQLAlchemy** and **Alembic**, tested with property-based tests, and monitored with **Prometheus**.
+
+### 3. `DistribuFlow-Real-Time` 🛡️
 - **Repo:** [DistribuFlow-Real-Time](https://github.com/YassineOUAHMANE/DistribuFlow-Real-Time)
 > **Real-time cyber attack detection** system using a cloud-native streaming architecture. Built with **Kafka** for ingestion, **Spark** for aggregation, and **Machine Learning** for classification. Fully orchestrated on **Kubernetes** with Prometheus/Grafana monitoring.
 
-### 2. `RecruitAI` 🤖
+### 4. `RecruitAI` 🤖
 - **Repo:** [RecruitAI](https://github.com/YassineOUAHMANE/RecruitAI)
 > An **Intelligent HR Assistant** that automates candidate screening. It leverages **LangGraph** for multi-agent orchestration, **Mistral AI** for extraction, and **Qdrant** vector database for high-performance RAG (Retrieval-Augmented Generation).
 
-### 3. `Distributed-Make` ⚙️
+### 5. `Distributed-Make` ⚙️
 - **Repo:** [Distributed-Make](https://github.com/YassineOUAHMANE/Distributed-Make)
 > A distributed systems laboratory project focused on performance benchmarking. Evaluates network latency and throughput using **PingPong** and **WordCount** workloads across **Grid5000** clusters.
 
-### 4. `Stock Sentiment Analysis` 📈
+### 6. `Stock Sentiment Analysis` 📈
 - **Repo:** [Stock-Sentiment-Analysis-Dashboard](https://github.com/YassineOUAHMANE/Stock-Sentiment-Analysis-Dashboard)
 > A financial intelligence dashboard built with **Streamlit**. It performs **NLP sentiment analysis** on live financial news to provide a correlation between media trends and real-time stock market movements.
 
