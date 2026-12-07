@@ -64,7 +64,7 @@
 
 ---
 
-## 🌟 Top `6` Repositories
+## 🌟 Top `7` Repositories
 
 ### 1. `gbfs-lakehouse` 🚲
 - **Repo:** [gbfs-lakehouse](https://github.com/YassineOUAHMANE/gbfs-lakehouse)
@@ -74,19 +74,23 @@
 - **Repo:** [contract-registry](https://github.com/YassineOUAHMANE/contract-registry)
 > A production-style **data-contract registry**: a **FastAPI** + **PostgreSQL** service where producers register versioned schemas, and any change that would break a consumer is refused before it ships. Built with **SQLAlchemy** and **Alembic**, tested with property-based tests, and monitored with **Prometheus**.
 
-### 3. `DistribuFlow-Real-Time` 🛡️
+### 3. `personal-finance-api` 💰
+- **Repo:** [personal-finance-api](https://github.com/YassineOUAHMANE/personal-finance-api)
+> A **personal finance REST API** in **Node.js**, **Express** and **PostgreSQL**, built spec-first by a team of four: categories with monthly budgets, transactions and spending stats computed in SQL, secured with **JWT** and per-IP rate limiting. Every request is validated against the **OpenAPI** contract, tested against a real database with **Stryker** mutation testing, and shipped through a **CI/CD** pipeline with a **SonarQube** quality gate and **semantic-release**.
+
+### 4. `DistribuFlow-Real-Time` 🛡️
 - **Repo:** [DistribuFlow-Real-Time](https://github.com/YassineOUAHMANE/DistribuFlow-Real-Time)
 > **Real-time cyber attack detection** system using a cloud-native streaming architecture. Built with **Kafka** for ingestion, **Spark** for aggregation, and **Machine Learning** for classification. Fully orchestrated on **Kubernetes** with Prometheus/Grafana monitoring.
 
-### 4. `RecruitAI` 🤖
+### 5. `RecruitAI` 🤖
 - **Repo:** [RecruitAI](https://github.com/YassineOUAHMANE/RecruitAI)
 > An **Intelligent HR Assistant** that automates candidate screening. It leverages **LangGraph** for multi-agent orchestration, **Mistral AI** for extraction, and **Qdrant** vector database for high-performance RAG (Retrieval-Augmented Generation).
 
-### 5. `Distributed-Make` ⚙️
+### 6. `Distributed-Make` ⚙️
 - **Repo:** [Distributed-Make](https://github.com/YassineOUAHMANE/Distributed-Make)
 > A distributed systems laboratory project focused on performance benchmarking. Evaluates network latency and throughput using **PingPong** and **WordCount** workloads across **Grid5000** clusters.
 
-### 6. `Stock Sentiment Analysis` 📈
+### 7. `Stock Sentiment Analysis` 📈
 - **Repo:** [Stock-Sentiment-Analysis-Dashboard](https://github.com/YassineOUAHMANE/Stock-Sentiment-Analysis-Dashboard)
 > A financial intelligence dashboard built with **Streamlit**. It performs **NLP sentiment analysis** on live financial news to provide a correlation between media trends and real-time stock market movements.
 
