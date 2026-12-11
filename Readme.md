@@ -1,10 +1,6 @@
 <h1 align="center">Yassine OUAHMANE</h1>
 
 <p align="center">
-  <img src="assets/ai-data-engineering-banner.jpg" alt="AI and data engineering: connecting AI agents, data pipelines, and data platforms" width="100%">
-</p>
-
-<p align="center">
   <strong>AI & Data Engineering</strong> · Data platforms · Reliable AI systems · Backend engineering
 </p>
 
