@@ -29,7 +29,7 @@
 ## Experience
 
 - **Software Engineer** : Air Liquide, Grenoble, France · 6 months
-- **Data Engineer** : Centrale Danone, Rabat, Morocco · 2 months
+- **Data Engineer** : Centrale Danone, Rabat, Morocco · 3 months
 - **Data Engineer** : 2Peerfect, Rabat, Morocco · 2 months
 - **Data Analyst** : Mentorness, Remote · 1 month
 
