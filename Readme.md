@@ -42,7 +42,9 @@
 ## Certifications
 
 - AWS Certified Cloud Practitioner
-- AWS Certified Data Engineer – Associate — ongoing
+- AWS Academy Graduate - AWS Academy Data Engineering
+- Databricks
+- SQL Advanced
 
 ---
 
