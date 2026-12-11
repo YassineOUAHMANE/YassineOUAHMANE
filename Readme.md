@@ -1,6 +1,10 @@
 <h1 align="center">Yassine OUAHMANE</h1>
 
 <p align="center">
+  <img src="assets/agents-data-platforms.gif" alt="Animated illustration connecting AI agents, orchestration, RAG, databases, vector search, streaming, and data platforms" width="100%">
+</p>
+
+<p align="center">
   <strong>AI & Data Engineering</strong> · Data platforms · Reliable AI systems · Backend engineering
 </p>
 
