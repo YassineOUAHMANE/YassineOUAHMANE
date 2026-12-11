@@ -25,14 +25,13 @@
 | [GBFS Lakehouse](https://github.com/YassineOUAHMANE/gbfs-lakehouse) | Batch data platform for bike-share feeds with Dagster, Parquet, dbt, DuckDB, data contracts, and SCD2 snapshots. |
 | [Data Contract Registry](https://github.com/YassineOUAHMANE/contract-registry) | FastAPI and PostgreSQL service for versioned schemas, compatibility validation, property-based tests, and Prometheus monitoring. |
 
-> **Evaluation note:** the two AI demos use synthetic fixtures. Their current metrics validate the project workflows; they are not claims about production or commercial-model performance.
 
 ## Experience
 
-- **Software Engineer** — Air Liquide, Grenoble, France · 6 months
-- **Data Engineer** — Centrale Danone, Rabat, Morocco · 2 months
-- **Data Engineer** — 2Peerfect, Rabat, Morocco · 2 months
-- **Data Analyst** — Mentorness, Remote · 1 month
+- **Software Engineer** : Air Liquide, Grenoble, France · 6 months
+- **Data Engineer** : Centrale Danone, Rabat, Morocco · 2 months
+- **Data Engineer** : 2Peerfect, Rabat, Morocco · 2 months
+- **Data Analyst** : Mentorness, Remote · 1 month
 
 ## Education
 
