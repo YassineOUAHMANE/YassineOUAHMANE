@@ -37,6 +37,7 @@
 
 - **ENSIMAG**, France — double-degree program
 - **National Institute of Posts and Telecommunications (INPT)**, Morocco — Data Engineering
+- **Lycée d'Excellence** — Preparatory Classes; ranked 11th among 1,000 participants
 
 ## Technical toolkit
 
