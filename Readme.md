@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Data Engineering student at <strong>ENSIMAG</strong> and <strong>INPT</strong>, building practical data and AI systems from ingestion and retrieval through evaluation and deployment.
+  IA & Data Engineering student at <strong>ENSIMAG</strong>, building practical data and AI systems from ingestion and retrieval through evaluation and deployment.
 </p>
 
 <p align="center">
