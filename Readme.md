@@ -35,16 +35,9 @@
 
 ## Education
 
-- **ENSIMAG**, France — double-degree program
-- **National Institute of Posts and Telecommunications (INPT)**, Morocco — Data Engineering
-- **Lycée d'Excellence** — Preparatory Classes; ranked 11th among 1,000 participants
-
-## Technical toolkit
-
-- **AI & retrieval:** LangGraph, LangChain, Mistral AI, OpenAI, Qdrant, RAG, agent evaluation
-- **Data & streaming:** Python, SQL, Apache Kafka, Apache Spark, Dagster, dbt, DuckDB, Parquet
-- **Backend & operations:** FastAPI, Pydantic, PostgreSQL, Docker, Kubernetes, Prometheus
-- **Analytics:** Power BI
+- **ENSIMAG**, France : double-degree program
+- **National Institute of Posts and Telecommunications (INPT)**, Morocco : Data Engineering
+- **Lycée d'Excellence** : Preparatory Classes; ranked 11th among 1,000 participants
 
 ## Certifications
 
