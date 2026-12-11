@@ -86,13 +86,13 @@
 - **Repo:** [RecruitAI](https://github.com/YassineOUAHMANE/RecruitAI)
 > An **Intelligent HR Assistant** that automates candidate screening. It leverages **LangGraph** for multi-agent orchestration, **Mistral AI** for extraction, and **Qdrant** vector database for high-performance RAG (Retrieval-Augmented Generation).
 
-### 6. `Distributed-Make` ⚙️
-- **Repo:** [Distributed-Make](https://github.com/YassineOUAHMANE/Distributed-Make)
-> A distributed systems laboratory project focused on performance benchmarking. Evaluates network latency and throughput using **PingPong** and **WordCount** workloads across **Grid5000** clusters.
+### 6. `agent-reliability-lab` 🧪
+- **Repo:** [agent-reliability-lab](https://github.com/YassineOUAHMANE/agent-reliability-lab)
+> An API-key-free Python benchmark for tool-using agents under deterministic timeouts, malformed output, schema drift, and conflicting sources. Compares low-cost and resilient policies with hard task budgets, recovery and cost metrics, JSON traces, tests, and CI.
 
-### 7. `Stock Sentiment Analysis` 📈
-- **Repo:** [Stock-Sentiment-Analysis-Dashboard](https://github.com/YassineOUAHMANE/Stock-Sentiment-Analysis-Dashboard)
-> A financial intelligence dashboard built with **Streamlit**. It performs **NLP sentiment analysis** on live financial news to provide a correlation between media trends and real-time stock market movements.
+### 7. `grounded-video-archive` 🎬
+- **Repo:** [grounded-video-archive](https://github.com/YassineOUAHMANE/grounded-video-archive)
+> A **FastAPI** and **SQLite FTS5** explorer for timestamped transcript search. Each result exposes transcript and curated frame-note evidence; the app abstains when lexical evidence is weak. Includes a synthetic demo corpus, interactive UI, Docker image, tests, and retrieval evaluation.
 
 ---
 
