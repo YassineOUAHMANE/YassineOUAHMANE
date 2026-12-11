@@ -66,33 +66,33 @@
 
 ## 🌟 Top `7` Repositories
 
-### 1. `gbfs-lakehouse` 🚲
-- **Repo:** [gbfs-lakehouse](https://github.com/YassineOUAHMANE/gbfs-lakehouse)
-> A **batch lakehouse** built on live bike-share feeds from Paris (Vélib') and Nantes (Naolib). Orchestrated with **Dagster**, it lands data as partitioned **Parquet** and models it with **dbt** on **DuckDB** into a star schema, with idempotent ingestion, row-level data contracts, **SCD2** snapshots and asset checks, to show which stations run out of bikes or docks, and when.
-
-### 2. `contract-registry` 📜
-- **Repo:** [contract-registry](https://github.com/YassineOUAHMANE/contract-registry)
-> A production-style **data-contract registry**: a **FastAPI** + **PostgreSQL** service where producers register versioned schemas, and any change that would break a consumer is refused before it ships. Built with **SQLAlchemy** and **Alembic**, tested with property-based tests, and monitored with **Prometheus**.
-
-### 3. `personal-finance-api` 💰
-- **Repo:** [personal-finance-api](https://github.com/YassineOUAHMANE/personal-finance-api)
-> A **personal finance REST API** in **Node.js**, **Express** and **PostgreSQL**, built spec-first by a team of four: categories with monthly budgets, transactions and spending stats computed in SQL, secured with **JWT** and per-IP rate limiting. Every request is validated against the **OpenAPI** contract, tested against a real database with **Stryker** mutation testing, and shipped through a **CI/CD** pipeline with a **SonarQube** quality gate and **semantic-release**.
-
-### 4. `DistribuFlow-Real-Time` 🛡️
-- **Repo:** [DistribuFlow-Real-Time](https://github.com/YassineOUAHMANE/DistribuFlow-Real-Time)
-> **Real-time cyber attack detection** system using a cloud-native streaming architecture. Built with **Kafka** for ingestion, **Spark** for aggregation, and **Machine Learning** for classification. Fully orchestrated on **Kubernetes** with Prometheus/Grafana monitoring.
-
-### 5. `RecruitAI` 🤖
-- **Repo:** [RecruitAI](https://github.com/YassineOUAHMANE/RecruitAI)
-> An **Intelligent HR Assistant** that automates candidate screening. It leverages **LangGraph** for multi-agent orchestration, **Mistral AI** for extraction, and **Qdrant** vector database for high-performance RAG (Retrieval-Augmented Generation).
-
-### 6. `agent-reliability-lab` 🧪
+### 1. `agent-reliability-lab` 🧪
 - **Repo:** [agent-reliability-lab](https://github.com/YassineOUAHMANE/agent-reliability-lab)
 > An API-key-free Python benchmark for tool-using agents under deterministic timeouts, malformed output, schema drift, and conflicting sources. Compares low-cost and resilient policies with hard task budgets, recovery and cost metrics, JSON traces, tests, and CI.
 
-### 7. `grounded-video-archive` 🎬
+### 2. `grounded-video-archive` 🎬
 - **Repo:** [grounded-video-archive](https://github.com/YassineOUAHMANE/grounded-video-archive)
 > A **FastAPI** and **SQLite FTS5** explorer for timestamped transcript search. Each result exposes transcript and curated frame-note evidence; the app abstains when lexical evidence is weak. Includes a synthetic demo corpus, interactive UI, Docker image, tests, and retrieval evaluation.
+
+### 3. `gbfs-lakehouse` 🚲
+- **Repo:** [gbfs-lakehouse](https://github.com/YassineOUAHMANE/gbfs-lakehouse)
+> A **batch lakehouse** built on live bike-share feeds from Paris (Vélib') and Nantes (Naolib). Orchestrated with **Dagster**, it lands data as partitioned **Parquet** and models it with **dbt** on **DuckDB** into a star schema, with idempotent ingestion, row-level data contracts, **SCD2** snapshots and asset checks, to show which stations run out of bikes or docks, and when.
+
+### 4. `contract-registry` 📜
+- **Repo:** [contract-registry](https://github.com/YassineOUAHMANE/contract-registry)
+> A production-style **data-contract registry**: a **FastAPI** + **PostgreSQL** service where producers register versioned schemas, and any change that would break a consumer is refused before it ships. Built with **SQLAlchemy** and **Alembic**, tested with property-based tests, and monitored with **Prometheus**.
+
+### 5. `personal-finance-api` 💰
+- **Repo:** [personal-finance-api](https://github.com/YassineOUAHMANE/personal-finance-api)
+> A **personal finance REST API** in **Node.js**, **Express** and **PostgreSQL**, built spec-first by a team of four: categories with monthly budgets, transactions and spending stats computed in SQL, secured with **JWT** and per-IP rate limiting. Every request is validated against the **OpenAPI** contract, tested against a real database with **Stryker** mutation testing, and shipped through a **CI/CD** pipeline with a **SonarQube** quality gate and **semantic-release**.
+
+### 6. `DistribuFlow-Real-Time` 🛡️
+- **Repo:** [DistribuFlow-Real-Time](https://github.com/YassineOUAHMANE/DistribuFlow-Real-Time)
+> **Real-time cyber attack detection** system using a cloud-native streaming architecture. Built with **Kafka** for ingestion, **Spark** for aggregation, and **Machine Learning** for classification. Fully orchestrated on **Kubernetes** with Prometheus/Grafana monitoring.
+
+### 7. `RecruitAI` 🤖
+- **Repo:** [RecruitAI](https://github.com/YassineOUAHMANE/RecruitAI)
+> An **Intelligent HR Assistant** that automates candidate screening. It leverages **LangGraph** for multi-agent orchestration, **Mistral AI** for extraction, and **Qdrant** vector database for high-performance RAG (Retrieval-Augmented Generation).
 
 ---
 
