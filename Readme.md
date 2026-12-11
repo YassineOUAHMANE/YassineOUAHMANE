@@ -1,7 +1,12 @@
 <h1 align="center">Yassine OUAHMANE</h1>
 
 <p align="center">
-  <img src="assets/agents-data-platforms.gif" alt="Animated illustration connecting AI agents, orchestration, RAG, databases, vector search, streaming, and data platforms" width="100%">
+  <img src="assets/agents-data-platforms-banner.jpg" alt="Illustration of AI agents and data platforms connected through orchestration, data pipelines, vector databases, lakehouses, and streaming" width="100%">
+</p>
+
+<p align="center">
+  <strong>Agents meet Data Platforms</strong><br>
+  From tool use and orchestration to connected, reliable data systems.
 </p>
 
 <p align="center">
@@ -9,7 +14,7 @@
 </p>
 
 <p align="center">
-  IA & Data Engineering student at <strong>ENSIMAG</strong>, building practical data and AI systems from ingestion and retrieval through evaluation and deployment.
+  Data Engineering student at <strong>ENSIMAG</strong>, building practical data and AI systems from ingestion and retrieval through evaluation and deployment.
 </p>
 
 <p align="center">
